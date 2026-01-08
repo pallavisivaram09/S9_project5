@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: linear-gradient(120deg, #fdfbff, #f3f6ff);
+  color: #3a3a3a;
+}
+
+/* HEADER */
+.head {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 24px 40px;
+  border-radius: 22px;
+  box-shadow: 0 20px 40px rgba(160, 140, 255, 0.18);
+}
+
+/* NAV */
+.head a {
+  margin-right: 26px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #7b7bff;
+  position: relative;
+}
+
+.head a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  transition: 0.3s;
+}
+
+.head a:hover::after {
+  width: 100%;
+}
+
+/* TITLE */
+.head h1 {
+  margin-top: 18px;
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #5b5be6;
+}
